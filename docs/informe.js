@@ -255,11 +255,6 @@ const Informe = (() => {
       }
       [0.25, 0.5, 0.75].forEach((k) => circ(cx, cy, rad(k), { border: L, bw: 0.5, dash: [3, 1.5, 0.8, 1.5] }));
       circ(cx, cy, r, { border: L, bw: 0.8 });
-      // valor del jugador en caja azul (el promedio va escrito junto al nombre de la stat)
-      filas.forEach((f, i) => {
-        const a = i * paso + paso / 2;
-        valorEnCaja(fmtV(f.v, f.tipo), a, Math.min(Math.max(rad(frac(f.v, f.max)), r0 + 11), r - 5), D.jugadorCaja);
-      });
     }
 
     // nombres de las stats alrededor, girados siguiendo el círculo (como PyPizza);

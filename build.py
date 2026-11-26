@@ -779,7 +779,7 @@ def main():
                 "informe": informe,
             })
 
-        jugadores.sort(key=lambda j: (j["subido"], slug(j["nombre"])))
+        jugadores.sort(key=lambda j: (j["subido"], -j["minutos"], slug(j["nombre"])))
         print(f"\n  {mx['label']} — fichas: {sum(not j['subido'] for j in jugadores)} registrados U{cat}"
               f" ({sum(not j['conDatos'] for j in jugadores)} sin minutos)"
               + (f" + {sum(j['subido'] for j in jugadores)} de otra categoría" if cp["otros"] else ""))
